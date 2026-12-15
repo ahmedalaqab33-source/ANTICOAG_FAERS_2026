@@ -1,0 +1,235 @@
+name,status,detail
+partition APIXABAN,PASS,C4 + non-C4 = PS
+percentage APIXABAN,PASS,Published percentage tolerance 1e-5
+partition WARFARIN,PASS,C4 + non-C4 = PS
+percentage WARFARIN,PASS,Published percentage tolerance 1e-5
+partition DABIGATRAN,PASS,C4 + non-C4 = PS
+percentage DABIGATRAN,PASS,Published percentage tolerance 1e-5
+partition EDOXABAN,PASS,C4 + non-C4 = PS
+percentage EDOXABAN,PASS,Published percentage tolerance 1e-5
+partition RIVAROXABAN,PASS,C4 + non-C4 = PS
+percentage RIVAROXABAN,PASS,Published percentage tolerance 1e-5
+five agents,PASS,5
+roles WARFARIN:2004,PASS,PS <= PS/SS <= any
+year WARFARIN:2004,PASS,Archive year within study period
+roles WARFARIN:2005,PASS,PS <= PS/SS <= any
+year WARFARIN:2005,PASS,Archive year within study period
+roles WARFARIN:2006,PASS,PS <= PS/SS <= any
+year WARFARIN:2006,PASS,Archive year within study period
+roles WARFARIN:2007,PASS,PS <= PS/SS <= any
+year WARFARIN:2007,PASS,Archive year within study period
+roles WARFARIN:2008,PASS,PS <= PS/SS <= any
+year WARFARIN:2008,PASS,Archive year within study period
+roles WARFARIN:2009,PASS,PS <= PS/SS <= any
+year WARFARIN:2009,PASS,Archive year within study period
+roles WARFARIN:2010,PASS,PS <= PS/SS <= any
+year WARFARIN:2010,PASS,Archive year within study period
+roles WARFARIN:2011,PASS,PS <= PS/SS <= any
+year WARFARIN:2011,PASS,Archive year within study period
+roles WARFARIN:2012,PASS,PS <= PS/SS <= any
+year WARFARIN:2012,PASS,Archive year within study period
+roles WARFARIN:2013,PASS,PS <= PS/SS <= any
+year WARFARIN:2013,PASS,Archive year within study period
+roles WARFARIN:2014,PASS,PS <= PS/SS <= any
+year WARFARIN:2014,PASS,Archive year within study period
+roles WARFARIN:2015,PASS,PS <= PS/SS <= any
+year WARFARIN:2015,PASS,Archive year within study period
+roles WARFARIN:2016,PASS,PS <= PS/SS <= any
+year WARFARIN:2016,PASS,Archive year within study period
+roles WARFARIN:2017,PASS,PS <= PS/SS <= any
+year WARFARIN:2017,PASS,Archive year within study period
+roles WARFARIN:2018,PASS,PS <= PS/SS <= any
+year WARFARIN:2018,PASS,Archive year within study period
+roles WARFARIN:2019,PASS,PS <= PS/SS <= any
+year WARFARIN:2019,PASS,Archive year within study period
+roles WARFARIN:2020,PASS,PS <= PS/SS <= any
+year WARFARIN:2020,PASS,Archive year within study period
+roles WARFARIN:2021,PASS,PS <= PS/SS <= any
+year WARFARIN:2021,PASS,Archive year within study period
+roles WARFARIN:2022,PASS,PS <= PS/SS <= any
+year WARFARIN:2022,PASS,Archive year within study period
+roles WARFARIN:2023,PASS,PS <= PS/SS <= any
+year WARFARIN:2023,PASS,Archive year within study period
+roles WARFARIN:2024,PASS,PS <= PS/SS <= any
+year WARFARIN:2024,PASS,Archive year within study period
+roles WARFARIN:2025,PASS,PS <= PS/SS <= any
+year WARFARIN:2025,PASS,Archive year within study period
+roles APIXABAN:2007,PASS,PS <= PS/SS <= any
+year APIXABAN:2007,PASS,Archive year within study period
+roles APIXABAN:2008,PASS,PS <= PS/SS <= any
+year APIXABAN:2008,PASS,Archive year within study period
+roles APIXABAN:2009,PASS,PS <= PS/SS <= any
+year APIXABAN:2009,PASS,Archive year within study period
+roles APIXABAN:2010,PASS,PS <= PS/SS <= any
+year APIXABAN:2010,PASS,Archive year within study period
+roles APIXABAN:2011,PASS,PS <= PS/SS <= any
+year APIXABAN:2011,PASS,Archive year within study period
+roles APIXABAN:2012,PASS,PS <= PS/SS <= any
+year APIXABAN:2012,PASS,Archive year within study period
+roles APIXABAN:2013,PASS,PS <= PS/SS <= any
+year APIXABAN:2013,PASS,Archive year within study period
+roles APIXABAN:2014,PASS,PS <= PS/SS <= any
+year APIXABAN:2014,PASS,Archive year within study period
+roles APIXABAN:2015,PASS,PS <= PS/SS <= any
+year APIXABAN:2015,PASS,Archive year within study period
+roles APIXABAN:2016,PASS,PS <= PS/SS <= any
+year APIXABAN:2016,PASS,Archive year within study period
+roles APIXABAN:2017,PASS,PS <= PS/SS <= any
+year APIXABAN:2017,PASS,Archive year within study period
+roles APIXABAN:2018,PASS,PS <= PS/SS <= any
+year APIXABAN:2018,PASS,Archive year within study period
+roles APIXABAN:2019,PASS,PS <= PS/SS <= any
+year APIXABAN:2019,PASS,Archive year within study period
+roles APIXABAN:2020,PASS,PS <= PS/SS <= any
+year APIXABAN:2020,PASS,Archive year within study period
+roles APIXABAN:2021,PASS,PS <= PS/SS <= any
+year APIXABAN:2021,PASS,Archive year within study period
+roles APIXABAN:2022,PASS,PS <= PS/SS <= any
+year APIXABAN:2022,PASS,Archive year within study period
+roles APIXABAN:2023,PASS,PS <= PS/SS <= any
+year APIXABAN:2023,PASS,Archive year within study period
+roles APIXABAN:2024,PASS,PS <= PS/SS <= any
+year APIXABAN:2024,PASS,Archive year within study period
+roles APIXABAN:2025,PASS,PS <= PS/SS <= any
+year APIXABAN:2025,PASS,Archive year within study period
+roles RIVAROXABAN:2007,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2007,PASS,Archive year within study period
+roles RIVAROXABAN:2008,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2008,PASS,Archive year within study period
+roles RIVAROXABAN:2009,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2009,PASS,Archive year within study period
+roles RIVAROXABAN:2010,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2010,PASS,Archive year within study period
+roles RIVAROXABAN:2011,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2011,PASS,Archive year within study period
+roles RIVAROXABAN:2012,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2012,PASS,Archive year within study period
+roles RIVAROXABAN:2013,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2013,PASS,Archive year within study period
+roles RIVAROXABAN:2014,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2014,PASS,Archive year within study period
+roles RIVAROXABAN:2015,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2015,PASS,Archive year within study period
+roles RIVAROXABAN:2016,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2016,PASS,Archive year within study period
+roles RIVAROXABAN:2017,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2017,PASS,Archive year within study period
+roles RIVAROXABAN:2018,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2018,PASS,Archive year within study period
+roles RIVAROXABAN:2019,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2019,PASS,Archive year within study period
+roles RIVAROXABAN:2020,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2020,PASS,Archive year within study period
+roles RIVAROXABAN:2021,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2021,PASS,Archive year within study period
+roles RIVAROXABAN:2022,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2022,PASS,Archive year within study period
+roles RIVAROXABAN:2023,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2023,PASS,Archive year within study period
+roles RIVAROXABAN:2024,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2024,PASS,Archive year within study period
+roles RIVAROXABAN:2025,PASS,PS <= PS/SS <= any
+year RIVAROXABAN:2025,PASS,Archive year within study period
+roles DABIGATRAN:2005,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2005,PASS,Archive year within study period
+roles DABIGATRAN:2006,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2006,PASS,Archive year within study period
+roles DABIGATRAN:2007,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2007,PASS,Archive year within study period
+roles DABIGATRAN:2008,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2008,PASS,Archive year within study period
+roles DABIGATRAN:2009,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2009,PASS,Archive year within study period
+roles DABIGATRAN:2010,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2010,PASS,Archive year within study period
+roles DABIGATRAN:2011,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2011,PASS,Archive year within study period
+roles DABIGATRAN:2012,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2012,PASS,Archive year within study period
+roles DABIGATRAN:2013,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2013,PASS,Archive year within study period
+roles DABIGATRAN:2014,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2014,PASS,Archive year within study period
+roles DABIGATRAN:2015,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2015,PASS,Archive year within study period
+roles DABIGATRAN:2016,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2016,PASS,Archive year within study period
+roles DABIGATRAN:2017,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2017,PASS,Archive year within study period
+roles DABIGATRAN:2018,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2018,PASS,Archive year within study period
+roles DABIGATRAN:2019,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2019,PASS,Archive year within study period
+roles DABIGATRAN:2020,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2020,PASS,Archive year within study period
+roles DABIGATRAN:2021,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2021,PASS,Archive year within study period
+roles DABIGATRAN:2022,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2022,PASS,Archive year within study period
+roles DABIGATRAN:2023,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2023,PASS,Archive year within study period
+roles DABIGATRAN:2024,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2024,PASS,Archive year within study period
+roles DABIGATRAN:2025,PASS,PS <= PS/SS <= any
+year DABIGATRAN:2025,PASS,Archive year within study period
+roles EDOXABAN:2012,PASS,PS <= PS/SS <= any
+year EDOXABAN:2012,PASS,Archive year within study period
+roles EDOXABAN:2013,PASS,PS <= PS/SS <= any
+year EDOXABAN:2013,PASS,Archive year within study period
+roles EDOXABAN:2014,PASS,PS <= PS/SS <= any
+year EDOXABAN:2014,PASS,Archive year within study period
+roles EDOXABAN:2015,PASS,PS <= PS/SS <= any
+year EDOXABAN:2015,PASS,Archive year within study period
+roles EDOXABAN:2016,PASS,PS <= PS/SS <= any
+year EDOXABAN:2016,PASS,Archive year within study period
+roles EDOXABAN:2017,PASS,PS <= PS/SS <= any
+year EDOXABAN:2017,PASS,Archive year within study period
+roles EDOXABAN:2018,PASS,PS <= PS/SS <= any
+year EDOXABAN:2018,PASS,Archive year within study period
+roles EDOXABAN:2019,PASS,PS <= PS/SS <= any
+year EDOXABAN:2019,PASS,Archive year within study period
+roles EDOXABAN:2020,PASS,PS <= PS/SS <= any
+year EDOXABAN:2020,PASS,Archive year within study period
+roles EDOXABAN:2021,PASS,PS <= PS/SS <= any
+year EDOXABAN:2021,PASS,Archive year within study period
+roles EDOXABAN:2022,PASS,PS <= PS/SS <= any
+year EDOXABAN:2022,PASS,Archive year within study period
+roles EDOXABAN:2023,PASS,PS <= PS/SS <= any
+year EDOXABAN:2023,PASS,Archive year within study period
+roles EDOXABAN:2024,PASS,PS <= PS/SS <= any
+year EDOXABAN:2024,PASS,Archive year within study period
+roles EDOXABAN:2025,PASS,PS <= PS/SS <= any
+year EDOXABAN:2025,PASS,Archive year within study period
+annual PS APIXABAN,PASS,144765
+annual PS WARFARIN,PASS,43237
+annual PS DABIGATRAN,PASS,67165
+annual PS EDOXABAN,PASS,7105
+annual PS RIVAROXABAN,PASS,123659
+observed agent-years,PASS,95
+flow deletion,PASS,Case identifiers less deletions
+flow PS,PASS,385931
+flow C4,PASS,161451
+period rows present,PASS,23
+period bounds APIXABAN 2004-2009,PASS,0/15
+period bounds DABIGATRAN 2004-2009,PASS,1/6
+period bounds RIVAROXABAN 2004-2009,PASS,0/2
+period bounds WARFARIN 2004-2009,PASS,3754/9902
+period bounds APIXABAN 2010-2012,PASS,0/80
+period bounds DABIGATRAN 2010-2012,PASS,6803/20207
+period bounds RIVAROXABAN 2010-2012,PASS,573/3635
+period bounds WARFARIN 2010-2012,PASS,2445/5540
+period bounds APIXABAN 2013-2016,PASS,7837/17757
+period bounds DABIGATRAN 2013-2016,PASS,6875/23449
+period bounds EDOXABAN 2013-2016,PASS,330/874
+period bounds RIVAROXABAN 2013-2016,PASS,11501/50315
+period bounds WARFARIN 2013-2016,PASS,5238/11736
+period bounds APIXABAN 2017-2020,PASS,28745/56183
+period bounds DABIGATRAN 2017-2020,PASS,5256/17673
+period bounds EDOXABAN 2017-2020,PASS,844/3130
+period bounds RIVAROXABAN 2017-2020,PASS,13883/52687
+period bounds WARFARIN 2017-2020,PASS,6252/12422
+period bounds APIXABAN 2021-2025,PASS,47082/70730
+period bounds DABIGATRAN 2021-2025,PASS,2709/5830
+period bounds EDOXABAN 2021-2025,PASS,939/3101
+period bounds RIVAROXABAN 2021-2025,PASS,8514/17020
+period bounds WARFARIN 2021-2025,PASS,1870/3637

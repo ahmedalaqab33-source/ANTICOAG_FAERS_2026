@@ -1,0 +1,9 @@
+gate,status,evidence
+Aggregate validation,PASS,234 checks passed locally
+Manuscript benchmarks,PASS,45 checks passed locally
+Unit tests,PASS,4 tests passed locally
+Raw reconstruction,HOLD,No end-to-end run in this release
+Clinical classification,PARTIAL,Independent adjudication remains open
+Licensing,PARTIAL,Public display authorized for eligible materials; no general reuse license
+Institutional ethics,HOLD,Author confirmation required
+Submission,PARTIAL,Journal and declarations require confirmation

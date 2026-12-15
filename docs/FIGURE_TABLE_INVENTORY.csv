@@ -1,0 +1,12 @@
+item,description,file
+Figure 1,End-to-end methodology,results/figure-vectors/Fig1.svg
+Figure 2,Relational linkage and analytical units,results/figure-vectors/Fig2.svg
+Figure 3,C4 classification,results/figure-vectors/Fig3.svg
+Figure 4,Historical processing and reporting-unit counts,results/figure-vectors/Fig4.svg
+Figure 5,Annual primary-suspect counts,results/figure-vectors/Fig5.svg
+Figure 6,Effective indication missingness by agent,results/figure-vectors/Fig6.svg
+Figure 7,Effective indication missingness by period,results/figure-vectors/Fig7.svg
+Table 1,Processing flow,Manuscript
+Table 2,Reporting-unit counts,Manuscript
+Table 3,C4 by agent,Manuscript
+Table 4,C4 by agent and period,Manuscript

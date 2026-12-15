@@ -1,0 +1,7 @@
+category,reason
+Raw AERS/FAERS reports and databases,Unnecessary report-level data; acquire from FDA
+MedDRA and RxNorm distributions,Third-party terms and licensed content
+Clinical phenotype review and confirmatory analyses,Outside descriptive manuscript scope; adjudication remains open
+Private correspondence and reviewer material,Confidential
+Third-party full-text articles,Copyrighted material
+Private configuration and credentials,Security and local paths
