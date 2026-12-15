@@ -1,0 +1,9 @@
+results/reproduced/
+node_modules/
+.env*
+*.log
+*.parquet
+*.duckdb*
+*.sqlite*
+*.zip
+__pycache__/
