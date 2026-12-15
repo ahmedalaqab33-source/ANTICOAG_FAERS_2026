@@ -1,0 +1,3 @@
+# Data governance
+
+Public files contain aggregate counts, figures, documentation and selected historical code. FDA quarterly archives must be acquired from the official source described in DATA_AVAILABILITY.md. Raw reports, databases, terminology distributions and clinical reviewer materials are excluded. Historical step 01 scripts require local configuration and appropriate rights to external resources. They are preserved for provenance and have not been rerun here. No institutional ethics determination is asserted.

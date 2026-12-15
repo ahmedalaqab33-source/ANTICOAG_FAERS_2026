@@ -5,3 +5,4 @@ The study is a retrospective descriptive analysis selected after historical outp
 The historical C4 rule classifies missing, unlinked or exclusively noninformative indications as effectively missing. The historical excluded groups were I0, I5 and I8. Multiple informative domains were not automatically missing. The complete term-level terminology is excluded from distribution. Candidate matches and clinical validity require specialist review.
 
 The denominator is the number of primary-suspect report–agent units. Percentages equal 100 times C4 divided by PS. Pooled percentages sum counts before division. Annual groupings use archive-quarter year. Missing strata must remain unavailable. Small strata are flagged in the period file.
+

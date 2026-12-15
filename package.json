@@ -1,0 +1,15 @@
+{
+  "name": "anticoag-faers-indication-missingness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Aggregate-only reproducibility for descriptive FAERS reporting research",
+  "scripts": {
+    "test": "node --test",
+    "reproduce": "node scripts/reproduce.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

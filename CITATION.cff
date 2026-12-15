@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when available."
+title: "Drug-Specific Indication Missingness and Longitudinal Reporting Patterns of Oral Anticoagulants: A Large-Scale FAERS Pharmacovigilance Study"
+type: dataset
+version: 1.0.0
+authors:
+  - family-names: Alaqab
+    given-names: Ahmed
+  - family-names: Balkhi
+    given-names: Bander
+  - family-names: Yahya
+    given-names: Faiza
+  - family-names: Al-Andoli
+    given-names: Mohammed Nasser

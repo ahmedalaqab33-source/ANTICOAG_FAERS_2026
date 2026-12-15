@@ -1,0 +1,3 @@
+# Historical step 01 code
+
+These unchanged scripts are preserved from the original project for provenance. They describe earlier data engineering stages and are not a validated end-to-end runner for this release. They depend on the historical workspace layout, a local configuration, FDA archives and an appropriately licensed RxNorm release. Do not run them against a source directory as an output location. The historical MedDRA phenotype workflow and clinical review files are excluded. The supported release mode starts with the aggregate CSV files.

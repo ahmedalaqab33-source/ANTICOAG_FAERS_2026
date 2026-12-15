@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="396pt" viewBox="0 0 648 396" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T17:12:32.608197</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 396 
+L 648 396 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 238.77504 109.9296 
+L 409.22496 109.9296 
+Q 414.82368 109.9296 414.82368 104.2272 
+L 414.82368 57.3408 
+Q 414.82368 51.6384 409.22496 51.6384 
+L 238.77504 51.6384 
+Q 233.17632 51.6384 233.17632 57.3408 
+L 233.17632 104.2272 
+Q 233.17632 109.9296 238.77504 109.9296 
+z
+" clip-path="url(#p162cea9d47)" style="fill: #e8f0f5; stroke: #456778; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 77.03424 204.9696 
+L 284.80896 204.9696 
+Q 290.40768 204.9696 290.40768 199.2672 
+L 290.40768 149.2128 
+Q 290.40768 143.5104 284.80896 143.5104 
+L 77.03424 143.5104 
+Q 71.43552 143.5104 71.43552 149.2128 
+L 71.43552 199.2672 
+Q 71.43552 204.9696 77.03424 204.9696 
+z
+" clip-path="url(#p162cea9d47)" style="fill: #eef5f4; stroke: #456778; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 363.19104 204.9696 
+L 570.96576 204.9696 
+Q 576.56448 204.9696 576.56448 199.2672 
+L 576.56448 149.2128 
+Q 576.56448 143.5104 570.96576 143.5104 
+L 363.19104 143.5104 
+Q 357.59232 143.5104 357.59232 149.2128 
+L 357.59232 199.2672 
+Q 357.59232 204.9696 363.19104 204.9696 
+z
+" clip-path="url(#p162cea9d47)" style="fill: #eef5f4; stroke: #456778; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 77.03424 312.6816 
+L 284.80896 312.6816 
+Q 290.40768 312.6816 290.40768 306.9792 
+L 290.40768 253.7568 
+Q 290.40768 248.0544 284.80896 248.0544 
+L 77.03424 248.0544 
+Q 71.43552 248.0544 71.43552 253.7568 
+L 71.43552 306.9792 
+Q 71.43552 312.6816 77.03424 312.6816 
+z
+" clip-path="url(#p162cea9d47)" style="fill: #dcece9; stroke: #456778; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 363.19104 312.6816 
+L 570.96576 312.6816 
+Q 576.56448 312.6816 576.56448 306.9792 
+L 576.56448 253.7568 
+Q 576.56448 248.0544 570.96576 248.0544 
+L 363.19104 248.0544 
+Q 357.59232 248.0544 357.59232 253.7568 
+L 357.59232 306.9792 
+Q 357.59232 312.6816 363.19104 312.6816 
+z
+" clip-path="url(#p162cea9d47)" style="fill: #dcece9; stroke: #456778; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173b50" x="25.4016" y="36.751719" transform="rotate(-0 25.4016 36.751719)">B | Relational keys and analytical grain</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(285.475 77.564547)">Selected DEMO</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(289.566406 89.522203)">(quarter, RID)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(152.778631 170.881484)">DRUG rows</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(120.381756 182.839141)">(quarter, RID, drug_seq)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(443.252619 170.881484)">INDI rows</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(394.917462 182.839141)">(quarter, RID, indi_drug_seq)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(136.127069 277.148547)">Report–agent unit</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(128.866131 289.106203)">(quarter, RID, agent)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(402.783087 277.148547)">Drug-linked indication set</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18394b" transform="translate(390.69715 289.106203)">Union across agent sequences</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 319.192587 107.511776 
+Q 252.46021 126.72017 187.232008 145.495598 
+" style="fill: none; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 191.629158 146.311118 
+L 187.232008 145.495598 
+L 190.522713 142.46719 
+z
+" style="fill: #527687; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 328.807413 107.511776 
+Q 395.53979 126.72017 460.767992 145.495598 
+" style="fill: none; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 457.477287 142.46719 
+L 460.767992 145.495598 
+L 456.370842 146.311118 
+z
+" style="fill: #527687; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 180.9216 206.170594 
+Q 180.9216 226.513482 180.9216 245.291123 
+" style="fill: none; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 182.9216 241.291123 
+L 180.9216 245.291123 
+L 178.9216 241.291123 
+z
+" style="fill: #527687; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 467.0784 206.170594 
+Q 467.0784 226.513482 467.0784 245.291123 
+" style="fill: none; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 469.0784 241.291123 
+L 467.0784 245.291123 
+L 465.0784 241.291123 
+z
+" style="fill: #527687; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 291.673406 280.368 
+Q 323.997282 280.368 354.755909 280.368 
+" style="fill: none; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 350.755909 278.368 
+L 354.755909 280.368 
+L 350.755909 282.368 
+z
+" style="fill: #527687; stroke: #527687; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #456778" x="25.4016" y="376.829062" transform="rotate(-0 25.4016 376.829062)">DRUG-to-INDI linkage uses matching quarter, RID and sequence. A report may contain multiple agents and indications.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p162cea9d47">
+   <rect x="12.96" y="7.92" width="622.08" height="380.16"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,1211 @@
+{
+  "checks": [
+    {
+      "name": "partition APIXABAN",
+      "status": "PASS",
+      "detail": "C4 + non-C4 = PS"
+    },
+    {
+      "name": "percentage APIXABAN",
+      "status": "PASS",
+      "detail": "Published percentage tolerance 1e-5"
+    },
+    {
+      "name": "partition WARFARIN",
+      "status": "PASS",
+      "detail": "C4 + non-C4 = PS"
+    },
+    {
+      "name": "percentage WARFARIN",
+      "status": "PASS",
+      "detail": "Published percentage tolerance 1e-5"
+    },
+    {
+      "name": "partition DABIGATRAN",
+      "status": "PASS",
+      "detail": "C4 + non-C4 = PS"
+    },
+    {
+      "name": "percentage DABIGATRAN",
+      "status": "PASS",
+      "detail": "Published percentage tolerance 1e-5"
+    },
+    {
+      "name": "partition EDOXABAN",
+      "status": "PASS",
+      "detail": "C4 + non-C4 = PS"
+    },
+    {
+      "name": "percentage EDOXABAN",
+      "status": "PASS",
+      "detail": "Published percentage tolerance 1e-5"
+    },
+    {
+      "name": "partition RIVAROXABAN",
+      "status": "PASS",
+      "detail": "C4 + non-C4 = PS"
+    },
+    {
+      "name": "percentage RIVAROXABAN",
+      "status": "PASS",
+      "detail": "Published percentage tolerance 1e-5"
+    },
+    {
+      "name": "five agents",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "name": "roles WARFARIN:2004",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2004",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2005",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2005",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2006",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2006",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2007",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2007",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2008",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2008",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2009",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2009",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2010",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2010",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2011",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2011",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2012",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2012",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2013",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2013",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2014",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2014",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2015",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2015",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2016",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2016",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2017",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2017",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2018",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2018",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2019",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2019",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2020",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2020",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2021",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2021",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2022",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2022",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2023",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2023",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2024",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2024",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles WARFARIN:2025",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year WARFARIN:2025",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2007",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2007",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2008",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2008",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2009",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2009",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2010",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2010",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2011",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2011",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2012",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2012",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2013",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2013",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2014",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2014",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2015",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2015",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2016",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2016",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2017",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2017",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2018",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2018",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2019",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2019",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2020",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2020",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2021",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2021",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2022",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2022",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2023",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2023",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2024",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2024",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles APIXABAN:2025",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year APIXABAN:2025",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2007",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2007",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2008",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2008",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2009",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2009",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2010",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2010",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2011",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2011",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2012",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2012",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2013",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2013",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2014",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2014",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2015",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2015",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2016",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2016",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2017",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2017",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2018",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2018",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2019",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2019",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2020",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2020",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2021",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2021",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2022",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2022",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2023",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2023",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2024",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2024",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles RIVAROXABAN:2025",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year RIVAROXABAN:2025",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2005",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2005",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2006",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2006",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2007",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2007",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2008",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2008",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2009",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2009",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2010",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2010",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2011",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2011",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2012",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2012",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2013",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2013",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2014",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2014",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2015",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2015",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2016",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2016",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2017",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2017",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2018",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2018",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2019",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2019",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2020",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2020",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2021",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2021",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2022",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2022",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2023",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2023",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2024",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2024",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles DABIGATRAN:2025",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year DABIGATRAN:2025",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2012",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2012",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2013",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2013",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2014",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2014",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2015",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2015",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2016",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2016",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2017",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2017",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2018",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2018",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2019",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2019",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2020",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2020",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2021",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2021",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2022",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2022",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2023",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2023",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2024",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2024",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "roles EDOXABAN:2025",
+      "status": "PASS",
+      "detail": "PS <= PS/SS <= any"
+    },
+    {
+      "name": "year EDOXABAN:2025",
+      "status": "PASS",
+      "detail": "Archive year within study period"
+    },
+    {
+      "name": "annual PS APIXABAN",
+      "status": "PASS",
+      "detail": "144765"
+    },
+    {
+      "name": "annual PS WARFARIN",
+      "status": "PASS",
+      "detail": "43237"
+    },
+    {
+      "name": "annual PS DABIGATRAN",
+      "status": "PASS",
+      "detail": "67165"
+    },
+    {
+      "name": "annual PS EDOXABAN",
+      "status": "PASS",
+      "detail": "7105"
+    },
+    {
+      "name": "annual PS RIVAROXABAN",
+      "status": "PASS",
+      "detail": "123659"
+    },
+    {
+      "name": "observed agent-years",
+      "status": "PASS",
+      "detail": "95"
+    },
+    {
+      "name": "flow deletion",
+      "status": "PASS",
+      "detail": "Case identifiers less deletions"
+    },
+    {
+      "name": "flow PS",
+      "status": "PASS",
+      "detail": "385931"
+    },
+    {
+      "name": "flow C4",
+      "status": "PASS",
+      "detail": "161451"
+    },
+    {
+      "name": "period rows present",
+      "status": "PASS",
+      "detail": "23"
+    },
+    {
+      "name": "period bounds APIXABAN 2004-2009",
+      "status": "PASS",
+      "detail": "0/15"
+    },
+    {
+      "name": "period bounds DABIGATRAN 2004-2009",
+      "status": "PASS",
+      "detail": "1/6"
+    },
+    {
+      "name": "period bounds RIVAROXABAN 2004-2009",
+      "status": "PASS",
+      "detail": "0/2"
+    },
+    {
+      "name": "period bounds WARFARIN 2004-2009",
+      "status": "PASS",
+      "detail": "3754/9902"
+    },
+    {
+      "name": "period bounds APIXABAN 2010-2012",
+      "status": "PASS",
+      "detail": "0/80"
+    },
+    {
+      "name": "period bounds DABIGATRAN 2010-2012",
+      "status": "PASS",
+      "detail": "6803/20207"
+    },
+    {
+      "name": "period bounds RIVAROXABAN 2010-2012",
+      "status": "PASS",
+      "detail": "573/3635"
+    },
+    {
+      "name": "period bounds WARFARIN 2010-2012",
+      "status": "PASS",
+      "detail": "2445/5540"
+    },
+    {
+      "name": "period bounds APIXABAN 2013-2016",
+      "status": "PASS",
+      "detail": "7837/17757"
+    },
+    {
+      "name": "period bounds DABIGATRAN 2013-2016",
+      "status": "PASS",
+      "detail": "6875/23449"
+    },
+    {
+      "name": "period bounds EDOXABAN 2013-2016",
+      "status": "PASS",
+      "detail": "330/874"
+    },
+    {
+      "name": "period bounds RIVAROXABAN 2013-2016",
+      "status": "PASS",
+      "detail": "11501/50315"
+    },
+    {
+      "name": "period bounds WARFARIN 2013-2016",
+      "status": "PASS",
+      "detail": "5238/11736"
+    },
+    {
+      "name": "period bounds APIXABAN 2017-2020",
+      "status": "PASS",
+      "detail": "28745/56183"
+    },
+    {
+      "name": "period bounds DABIGATRAN 2017-2020",
+      "status": "PASS",
+      "detail": "5256/17673"
+    },
+    {
+      "name": "period bounds EDOXABAN 2017-2020",
+      "status": "PASS",
+      "detail": "844/3130"
+    },
+    {
+      "name": "period bounds RIVAROXABAN 2017-2020",
+      "status": "PASS",
+      "detail": "13883/52687"
+    },
+    {
+      "name": "period bounds WARFARIN 2017-2020",
+      "status": "PASS",
+      "detail": "6252/12422"
+    },
+    {
+      "name": "period bounds APIXABAN 2021-2025",
+      "status": "PASS",
+      "detail": "47082/70730"
+    },
+    {
+      "name": "period bounds DABIGATRAN 2021-2025",
+      "status": "PASS",
+      "detail": "2709/5830"
+    },
+    {
+      "name": "period bounds EDOXABAN 2021-2025",
+      "status": "PASS",
+      "detail": "939/3101"
+    },
+    {
+      "name": "period bounds RIVAROXABAN 2021-2025",
+      "status": "PASS",
+      "detail": "8514/17020"
+    },
+    {
+      "name": "period bounds WARFARIN 2021-2025",
+      "status": "PASS",
+      "detail": "1870/3637"
+    }
+  ],
+  "pooled": {
+    "ps": 385931,
+    "c4": 161451,
+    "percent": 41.83416206523964
+  },
+  "agents": {
+    "APIXABAN": {
+      "n": 144765,
+      "m": 83664,
+      "non": 61101,
+      "percent": 57.79297482126204
+    },
+    "WARFARIN": {
+      "n": 43237,
+      "m": 19559,
+      "non": 23678,
+      "percent": 45.236718551240834
+    },
+    "DABIGATRAN": {
+      "n": 67165,
+      "m": 21644,
+      "non": 45521,
+      "percent": 32.22511724856696
+    },
+    "EDOXABAN": {
+      "n": 7105,
+      "m": 2113,
+      "non": 4992,
+      "percent": 29.739619985925405
+    },
+    "RIVAROXABAN": {
+      "n": 123659,
+      "m": 34471,
+      "non": 89188,
+      "percent": 27.875852141776985
+    }
+  }
+}
