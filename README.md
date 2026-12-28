@@ -80,3 +80,7 @@ C4 covers missing or unlinked indications and linked indications containing only
 Historical code requires separately obtained source data and licensed resources. The complete raw-data reconstruction has not been demonstrated in this release. Clinical adjudication and institutional determinations remain subject to author confirmation. No confirmatory safety analysis is included.
 
 See [data availability](DATA_AVAILABILITY.md) and [license review](docs/LICENSE_REVIEW.md). No open-source license is granted by this repository. Cite the author list in [CITATION.cff](CITATION.cff). No publication DOI is asserted.
+
+## Current analytical development
+
+See the [29 December 2026 analytical development and publication roadmap](docs/ANALYTICAL_DEVELOPMENT_2026-12-29.md) for the distinction between local research progress and publicly reproducible artifacts.
