@@ -4,6 +4,28 @@
 
 This repository preserves descriptive pharmacovigilance outputs from FDA AERS/FAERS quarterly extracts for 2004–2025. It provides aggregate validation, historical engineering code and publication figures for warfarin, apixaban, rivaroxaban, dabigatran and edoxaban.
 
+## Research development update — 29 December 2026
+
+**Status: analytical development completed for the current study scope; manuscript undergoing final scientific and editorial review.**
+
+The subsequent local research workflow extends the historical descriptive release with:
+
+- Explicit separation of missing or unlinked indications from linked noninformative indication documentation.
+- Exploratory adjusted regression with common-support restrictions, robust uncertainty estimates and multiplicity control.
+- Missing-age diagnostics, complete-case sensitivity analyses and temporal heterogeneity assessment.
+- Drug-identity provenance review, alternative mapping sensitivity analyses and immutable-source verification.
+- Investigator review of the indication classification framework and preparation of a publication candidate.
+
+These developments are documented here as a project-status update, not as a claim that the new analytical code or outputs are already available in this repository. The existing public aggregate reproduction commands retain their original scope.
+
+### Scientific interpretation
+
+The endpoint measures indication documentation completeness, not prescribing appropriateness, off-label use, adverse-event incidence or causal comparative safety. Adjusted associations are exploratory; differences in missing covariates and common support constrain interpretation. Historical archive equivalence and complete independent raw-data reconstruction have not been established.
+
+### Publication and reproducibility roadmap
+
+Before a publication-linked release, reconcile the final manuscript and references, confirm author approval and applicable journal and institutional requirements, review code and data redistribution permissions, and deposit a versioned, tested analytical workflow with environment specifications and provenance manifests. Unpublished manuscript files, new numerical results, internal reviewer correspondence and submission archives are intentionally excluded from this update.
+
 ## Principal findings
 
 The preserved aggregates contain 770,803 distinct report keys and 786,570 report–agent units. Among 385,931 primary-suspect units, 161,451 (41.83%) meet the historical C4 rule. A report can contribute to multiple agents.
