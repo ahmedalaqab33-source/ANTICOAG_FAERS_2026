@@ -30,3 +30,7 @@ Describe the unit as a report–agent observation, not a unique patient. Disting
 - [ ] Create a versioned release and corresponding integrity manifest.
 
 No new unpublished numerical findings, restricted terminology, reviewer correspondence or author information are included here.
+
+## Verified public CI milestone
+
+GitHub Actions run [#7](https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026/actions/runs/52411541920) completed successfully for commit `b86ae50d535dd76862038ce5e5863b97e96cdd82`. This verifies the configured historical aggregate workflow, including manuscript benchmark reconciliation and committed-output comparison. It does not validate the unreleased adjusted analyses or establish full manuscript synchronization. The next release remains gated on actual updated code, permitted outputs and independent execution.
