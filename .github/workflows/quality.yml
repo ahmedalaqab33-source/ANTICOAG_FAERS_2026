@@ -12,4 +12,8 @@ jobs:
           node-version: '24'
       - run: node --test
       - run: node scripts/reproduce.mjs
+      - name: Reconcile historical manuscript benchmarks
+        run: node scripts/reconcile-manuscript.mjs
+      - name: Verify reproduced reports match committed benchmarks
+        run: git diff --exit-code -- results/reproduced
 
