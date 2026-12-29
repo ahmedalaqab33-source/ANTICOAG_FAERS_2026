@@ -32,3 +32,21 @@ def independent_holm(log_p):
         result[index] = running
 
     return result
+
+
+def max_error(a, b):
+    return float(
+        np.max(
+            np.abs(
+                np.asarray(a, dtype=float) -
+                np.asarray(b, dtype=float)
+            )
+        )
+    )
+
+
+def format_p(log_p):
+    if log_p < math.log(1e-300):
+        return "<1e-300"
+
+    return f"{math.exp(log_p):.10g}"

@@ -16,7 +16,7 @@ The subsequent local research workflow extends the historical descriptive releas
 - Drug-identity provenance review, alternative mapping sensitivity analyses and immutable-source verification.
 - Investigator review of the indication classification framework and preparation of a publication candidate.
 
-These developments are documented here as a project-status update, not as a claim that the new analytical code or outputs are already available in this repository. The existing public aggregate reproduction commands retain their original scope.
+Selected functions are available in [the recovery register](manifests/recovered.csv). Later research outputs remain private. The existing public aggregate reproduction commands retain their original scope.
 
 ### Scientific interpretation
 

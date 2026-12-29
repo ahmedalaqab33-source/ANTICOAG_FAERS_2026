@@ -38,3 +38,11 @@ Read synthetic.csv for counts, Wilson limits and standardized probabilities.
 The SVG shows synthetic probabilities. No displayed value estimates a study
 result. Check SHA256SUMS against the two output files. The historical scripts
 and the current demonstration describe different execution scopes.
+
+## Supporting checks
+
+The unit suite also exercises the original worksheet header checks, column
+contract, document-part digests and archive verifier on synthetic objects.
+The archive helper assumes small trusted inputs with a historical CSV manifest.
+Do not use it as a security boundary for untrusted uploads. The schema helper
+expects a caller-owned connection. All tests use memory or temporary directories.

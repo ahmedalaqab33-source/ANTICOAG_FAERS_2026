@@ -10,8 +10,8 @@ This document records the investigator-reported local development milestone. It 
 |---|---|---|
 | Source engineering | Quarterly harmonization, case-version selection, deletion handling and drug linkage | Historical scripts preserved; end-to-end reconstruction not demonstrated |
 | Endpoint | Broad documentation deficiency and strict missing/unlinked definition | Historical broad aggregates available; updated decomposition not released |
-| Regression | Exploratory logistic models with common support and robust uncertainty | Updated model code and outputs not deposited |
-| Sensitivity | Missing-age diagnostics, complete-case models, temporal interaction and identity-mapping scenarios | Updated artifacts not deposited |
+| Regression | Exploratory logistic models with common support and robust uncertainty | Selected model functions now available. Restricted outputs withheld |
+| Sensitivity | Missing-age diagnostics, complete-case models, temporal interaction and identity-mapping scenarios | Support and formula functions available. Full runs withheld |
 | Clinical review | Investigator-reported acceptance of classification framework | Independent sign-off and implementation verification not asserted |
 | Publication | Local candidate prepared and undergoing editorial review | Manuscript and submission archive intentionally withheld |
 

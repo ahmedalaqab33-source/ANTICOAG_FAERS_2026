@@ -154,3 +154,55 @@ class Recovery(unittest.TestCase):
         for row in models.MARGINALS:
             expected = self.frame.loc[self.frame.agent == row["agent"], "broad_c4"].mean()
             self.assertAlmostEqual(row["adjusted_probability"], expected)
+
+
+    def test_sheet_contract(self):
+        from types import SimpleNamespace
+        from src.recovered.evidence import rows_from_sheet
+        sheet = SimpleNamespace(title="Synthetic", values=[["key"], [None], ["A"]])
+        self.assertEqual(rows_from_sheet(sheet), [{"key": "A"}])
+        sheet.values = [["key", "key"]]
+        with self.assertRaises(RuntimeError):
+            rows_from_sheet(sheet)
+
+    def test_schema_contract(self):
+        from src.recovered import schema
+        schema.CON = self.db
+        schema.require_columns("demo", ["rid", "caseid"])
+        with self.assertRaisesRegex(RuntimeError, "Missing columns"):
+            schema.require_columns("demo", ["unknown_field"])
+
+    def test_precision_display(self):
+        self.assertEqual(precision.max_error([1, 2], [1, 4]), 2)
+        self.assertEqual(precision.format_p(-900), "<1e-300")
+
+    def test_archive_integrity(self):
+        import zipfile
+        from src.recovered import archive_integrity as audit
+        from src.recovered.document_integrity import protected_parts
+        for content in (b"fixture", b"altered"):
+            path = self.root / content.decode()
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("word/media/test", content)
+                z.writestr("FINAL_SHA256_MANIFEST.csv", "relative_path,sha256,size_bytes\n"
+                           + "word/media/test," + audit.sha_bytes(b"fixture") + ",7\n")
+            self.assertEqual(protected_parts(path), {"word/media/test": audit.sha_bytes(content)})
+            with zipfile.ZipFile(path) as z:
+                self.assertEqual(audit.read_member(z, "test"), content)
+                if content == b"fixture":
+                    self.assertEqual(len(audit.verify_archive(z, 1)), 1)
+                else:
+                    with self.assertRaises(RuntimeError):
+                        audit.verify_archive(z, 1)
+
+    def test_multistratum_fit(self):
+        f = self.frame.copy()
+        j = f.rid.astype(int)
+        f["archive_period"] = np.where(j % 3 == 0, "2017_2020", "2021_2025")
+        f["sex_group"] = np.where(j % 7 < 3, "F", "M")
+        f["reporter_region"] = np.where(j % 11 < 6, "US", "NON_US")
+        result = models.fit_model(f, "broad_c4", "SYNTHETIC_STRATA")
+        self.assertEqual(result["formula"], sensitivity.make_formula(f, "broad_c4"))
+        target = models.common_target(f)
+        self.assertGreater(len(target), 1)
+        self.assertAlmostEqual(target.weight.sum(), 1)
