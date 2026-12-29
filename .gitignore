@@ -7,4 +7,23 @@ node_modules/
 *.sqlite*
 *.zip
 __pycache__/
+*.docx
+*.xlsx
+*.pem
+*.key
+*.rds
+private/
+restricted/
+submission/
 
+synthetic-output/
+.venv/
+*.pyc
+
+raw/
+manuscripts/
+reviewers/
+*.pfx
+*.p12
+*.tar.gz
+*.7z
