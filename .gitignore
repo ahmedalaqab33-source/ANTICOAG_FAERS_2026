@@ -7,4 +7,11 @@ node_modules/
 *.sqlite*
 *.zip
 __pycache__/
-
+*.docx
+*.xlsx
+*.pem
+*.key
+*.rds
+private/
+restricted/
+submission/

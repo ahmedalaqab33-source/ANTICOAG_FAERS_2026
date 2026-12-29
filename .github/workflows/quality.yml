@@ -16,4 +16,4 @@ jobs:
         run: node scripts/reconcile-manuscript.mjs
       - name: Verify reproduced reports match committed benchmarks
         run: git diff --exit-code -- results/reproduced
-
+      - run: node scripts/snapshot.mjs

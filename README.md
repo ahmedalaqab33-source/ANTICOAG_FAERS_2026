@@ -84,3 +84,9 @@ See [data availability](DATA_AVAILABILITY.md) and [license review](docs/LICENSE_
 ## Current analytical development
 
 See the [29 December 2026 analytical development and publication roadmap](docs/ANALYTICAL_DEVELOPMENT_2026-12-29.md) for the distinction between local research progress and publicly reproducible artifacts.
+
+## Verification boundary
+
+[Run the aggregate checks and interpret their scope](docs/verification.md).
+The original SHA256_MANIFEST.csv describes an earlier snapshot. Use
+`node scripts/snapshot.mjs` for the current tracked tree.

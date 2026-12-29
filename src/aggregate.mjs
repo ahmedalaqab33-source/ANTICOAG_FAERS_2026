@@ -45,6 +45,8 @@ export function reconcile(missing, annual, periods, flow) {
     if (!agents.includes(r.agent) || byAgent.has(r.agent)) throw new Error('Invalid agent key');
     const n = count(r.total_PS_units, 'PS'), m = count(r.missing_C4, 'C4');
     const non = count(r.non_C4, 'non-C4');
+    if (!/^\d+(?:\.\d+)?$/.test(r.missing_C4_percent) || !n)
+      throw new Error('Invalid percentage or denominator');
     byAgent.set(r.agent, {n,m,non,percent:percent(m,n)});
     check('partition ' + r.agent, m + non === n, 'C4 + non-C4 = PS');
     check('percentage ' + r.agent, Math.abs(percent(m,n) - Number(r.missing_C4_percent)) < 0.00001, 'Published percentage tolerance 1e-5');
@@ -64,6 +66,8 @@ export function reconcile(missing, annual, periods, flow) {
   check('observed agent-years', seen.size === 95, String(seen.size));
   const ps = [...byAgent.values()].reduce((s,r) => s+r.n,0);
   const c4 = [...byAgent.values()].reduce((s,r) => s+r.m,0);
+  if (new Set(flow.map(r => r.stage)).size !== flow.length ||
+      flow.some(r => !r.stage?.trim())) throw new Error('Invalid flow stage');
   const f = new Map(flow.map(r => [r.stage, count(r.count,r.stage)]));
   check('flow deletion', f.get('Operational case identifiers') - f.get('FDA-deleted cases') === f.get('Retained source reports'), 'Case identifiers less deletions');
   check('flow PS', ps === f.get('Primary-suspect units'), String(ps));
