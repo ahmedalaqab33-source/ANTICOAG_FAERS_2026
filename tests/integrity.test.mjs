@@ -17,7 +17,7 @@ test('missing count column fails', () =>
 test('duplicate years fail', () =>
   assert.throws(() => reconcile([row],[year,year],[],[]), /annual key/));
 test('common private file patterns are denied', () => {
-  for (const path of ['private/a.csv','a.DUCKDB.wal','draft.docx','data/.env.local','a.zip'])
+  for (const path of ['private/a.csv','a.DUCKDB.wal','draft.docx','data/.env.local','a.zip','a.pfx','data/raw/items.csv','manuscripts/draft.md','a.tar.gz'])
     assert.ok(restricted(path));
   assert.ok(!restricted('data/aggregated/example.csv'));
 });

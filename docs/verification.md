@@ -10,7 +10,7 @@ flowchart LR
   D --> G[Local exploratory models]
 ```
 
-Only E to F runs in public CI. From a clean checkout with Git and Node 24,
+The aggregate job checks E to F. The [synthetic job](synthetic.md) uses generated inputs and verifies the README chart and recovery register with `python scripts/verify-portfolio.py`. From a clean checkout with Git and Node 24,
 run these commands in order. No package installation is required.
 
 ```sh

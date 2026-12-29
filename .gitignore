@@ -19,3 +19,11 @@ submission/
 synthetic-output/
 .venv/
 *.pyc
+
+raw/
+manuscripts/
+reviewers/
+*.pfx
+*.p12
+*.tar.gz
+*.7z
