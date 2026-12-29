@@ -14,3 +14,9 @@ Initial local candidate with aggregate-only validation, preserved R2 figures and
 ### Unreleased
 
 Reject ambiguous flow keys and incomplete percentages. Add tracked-file integrity checks and negative tests. Historical aggregate outputs are unchanged.
+
+### Synthetic analysis and source recovery
+
+Added selected historical functions and SQL projections with a synthetic
+integration example and statistical tests. Prior descriptive release artifacts
+and historical checksum lists are unchanged.

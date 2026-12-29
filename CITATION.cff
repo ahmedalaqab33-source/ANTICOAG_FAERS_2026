@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript when available."
+message: "Cite the dataset and identify the exact software commit. No journal publication is implied."
 title: "Drug-Specific Indication Missingness and Longitudinal Reporting Patterns of Oral Anticoagulants: A Large-Scale FAERS Pharmacovigilance Study"
 type: dataset
 version: 1.0.0
@@ -12,3 +12,5 @@ authors:
     given-names: Faiza
   - family-names: Al-Andoli
     given-names: Mohammed Nasser
+
+repository-code: "https://github.com/ahmedalaqab33-source/ANTICOAG_FAERS_2026"

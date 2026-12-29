@@ -17,3 +17,17 @@ jobs:
       - name: Verify reproduced reports match committed benchmarks
         run: git diff --exit-code -- results/reproduced
       - run: node scripts/snapshot.mjs
+
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install --only-binary=:all: -r requirements.txt
+      - run: python -m pip check
+      - run: python -m unittest discover -s tests -v
+      - run: python synthetic.py synthetic-output
+      - run: cd synthetic-output && sha256sum -c SHA256SUMS

@@ -90,3 +90,20 @@ See the [29 December 2026 analytical development and publication roadmap](docs/A
 [Run the aggregate checks and interpret their scope](docs/verification.md).
 The original SHA256_MANIFEST.csv describes an earlier snapshot. Use
 `node scripts/snapshot.mjs` for the current tracked tree.
+
+## Run the recovered analytical functions
+
+The [synthetic demonstration](docs/synthetic.md) exercises selected historical SQL
+and Python functions using fabricated records. It fits an exploratory model,
+computes contrasts, and produces a labeled CSV, SVG and SHA-256 list.
+Use Python 3.14 in a fresh virtual environment from the repository root.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python synthetic.py synthetic-output
+```
+
+[Source map](manifests/recovered.csv) · [Statistical scope](docs/METHODS.md).
+Earlier milestone descriptions refer to the repository at their respective dates.
+No restricted-data fit or manuscript verification is performed by this example.

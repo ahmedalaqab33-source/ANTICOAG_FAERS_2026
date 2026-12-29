@@ -8,3 +8,4 @@ Full raw-data reconstruction requires the original ingestion, identity, linkage 
 
 The upstream confirmatory protocol and SAP candidates were unsigned in the verified MASTER01 assessment. Confirmatory ROR, bootstrap and QBA analyses remain outside this descriptive scope.
 
+For the separate Python integration pathway, see [Synthetic analysis](synthetic.md).
